@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="id" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bidang Mobilisasi Sumber Daya - Porprov VII Banten 2026</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #0b0f19;
+        }
+        .gradient-text {
+            background: linear-gradient(135deg, #38bdf8, #818cf8, #c084fc);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .custom-card {
+            background: rgba(17, 24, 39, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .custom-card:hover {
+            transform: translateY(-5px);
+            border-color: rgba(99, 102, 241, 0.4);
+            box-shadow: 0 10px 25px -5px rgba(99, 102, 241, 0.2);
+        }
+    </style>
+</head>
+<body class="text-gray-200 min-h-screen flex flex-col justify-between">
+
+    <nav class="sticky top-0 z-50 bg-[#0b0f19]/80 backdrop-blur-md border-b border-gray-800 px-6 py-4">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 bg-indigo-600 rounded-xl flex items-center justify-center font-bold text-xl shadow-lg shadow-indigo-500/30 text-white">
+                    M
+                </div>
+                <span class="font-bold text-lg tracking-wider text-white">MOBILISASI SUMBER DAYA</span>
+            </div>
+            <div class="flex flex-wrap justify-center gap-2">
+                <button onclick="showSection('home')" class="nav-btn px-4 py-2 rounded-lg text-sm font-medium transition-all duration-300 bg-indigo-600 text-white shadow-lg shadow-indigo-600/20">Home</button>
+                <button onclick="showSection('cabor')" class="nav-btn px-4 py-2 rounded-lg text-sm font-medium transition-all duration-300 text-gray-400 hover:text-white hover:bg-gray-800">Cabor</button>
+                <button onclick="showSection('venue')" class="nav-btn px-4 py-2 rounded-lg text-sm font-medium transition-all duration-300 text-gray-400 hover:text-white hover:bg-gray-800">Venue</button>
+                <button onclick="showSection('hotel')" class="nav-btn px-4 py-2 rounded-lg text-sm font-medium transition-all duration-300 text-gray-400 hover:text-white hover:bg-gray-800">Akomodasi</button>
+                <button onclick="showSection('kesehatan')" class="nav-btn px-4 py-2 rounded-lg text-sm font-medium transition-all duration-300 text-gray-400 hover:text-white hover:bg-gray-800">Kesehatan</button>
+                
+                <div class="relative inline-block text-left">
+                    <button onclick="toggleRestoDropdown()" class="nav-btn px-4 py-2 rounded-lg text-sm font-medium transition-all duration-300 text-gray-400 hover:text-white hover:bg-gray-800 flex items-center gap-1">
+                        Resto <i class="fa-solid fa-chevron-down text-xs ml-1"></i>
+                    </button>
+                    <div id="resto-dropdown" class="hidden absolute right-0 mt-2 w-48 rounded-xl bg-gray-900 border border-gray-800 shadow-2xl z-50 overflow-hidden">
+                        <div class="py-1">
+                            <a href="#" onclick="showRestoWilayah('Ciputat')" class="block px-4 py-2.5 text-sm text-gray-300 hover:bg-indigo-600 hover:text-white transition-colors">Ciputat</a>
+                            <a href="#" onclick="showRestoWilayah('Pamulang')" class="block px-4 py-2.5 text-sm text-gray-300 hover:bg-indigo-600 hover:text-white transition-colors">Pamulang</a>
+                            <a href="#" onclick="showRestoWilayah('Serpong')" class="block px-4 py-2.5 text-sm text-gray-300 hover:bg-indigo-600 hover:text-white transition-colors">Serpong</a>
+                            <a href="#" onclick="showRestoWilayah('Pondok Aren')" class="block px-4 py-2.5 text-sm text-gray-300 hover:bg-indigo-600 hover:text-white transition-colors">Pondok Aren</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </nav>
+
+    <main class="max-w-7xl w-full mx-auto p-6 my-auto">
+        
+        <section id="home" class="content-section flex flex-col items-center text-center justify-center py-12">
+            
+            <div class="relative w-40 h-40 mb-8 bg-gradient-to-tr from-amber-500 to-red-600 rounded-full p-1 shadow-2xl shadow-red-500/20 flex items-center justify-center">
+                <div class="w-full h-full bg-[#0b0f19] rounded-full flex flex-col items-center justify-center p-4 border border-gray-800 overflow-hidden">
+                    <img src="Logo-KONI-Tangsel-200x258.png" alt="Logo KONI Tangsel" class="w-20 h-auto object-contain mb-1">
+                    <span class="text-[10px] font-bold text-white tracking-widest text-center mt-1">KONI TANGSEL</span>
+                </div>
+            </div>
+
+            <h1 class="text-4xl md:text-6xl font-black tracking-tight mb-4">
+                <span class="gradient-text">Selamat Datang di Bidang<br>Mobilisasi Sumber Daya</span>
+            </h1>
+            <p class="text-gray-400 text-lg md:text-xl max-w-2xl font-light mb-8">
+                Pusat data kesiapan infrastruktur, sarana, dan kemitraan strategis Kota Tangerang Selatan menyambut perhelatan akbar <span class="text-indigo-400 font-semibold">Porprov VII Banten 2026</span>.
+            </p>
+
+            <div class="max-w-xl w-full bg-indigo-950/20 border border-indigo-500/20 rounded-2xl p-6 text-left mb-6 backdrop-blur-sm shadow-xl shadow-indigo-950/20">
+    <h3 class="text-lg font-bold text-white flex items-center gap-2 mb-3">
+        <i class="fa-solid fa-handshake-angle text-indigo-400"></i> Kebutuhan Bidang
+    </h3>
+    <div class="space-y-2 text-sm text-gray-300">
+        <p class="flex items-start gap-2">
+            <span class="text-indigo-400 mt-0.5">•</span>
+            <span>Kebutuhan Volunteer sebanyak 25 orang pada masing-masing kecamatan (7 Kecamatan)</span>
+        </p>
+        <p class="flex items-start gap-2">
+            <span class="text-indigo-400 mt-0.5">•</span>
+            <span>Biaya yang diperlukan Rp.150.000,00 per-orang</span>
+        </p>
+        <p class="flex items-start gap-2">
+            <span class="text-indigo-400 mt-0.5">•</span>
+            <span>Total Biaya Rp.26.250.000,00 untuk kebutuhan Volunteer di 7 Kecamatan</span>
+        </p>
+    </div>
+</div>
+
+<div class="w-full flex justify-center pt-4">
+    <button onclick="showSection('cabor')" class="px-8 py-3.5 bg-gradient-to-r from-indigo-600 to-purple-600 rounded-xl font-semibold shadow-lg shadow-indigo-600/30 hover:opacity-90 transition-all transform hover:-translate-y-0.5 text-white tracking-wide">
+        Jelajahi Data
+    </button>
+</div>
+        </section>
+
+        <section id="cabor" class="content-section hidden">
+            <div class="mb-6">
+                <h2 class="text-2xl font-bold text-white"><i class="fa-solid fa-running text-indigo-500 mr-2"></i>Daftar Cabang Olahraga</h2>
+                <p class="text-gray-400 text-sm">Total 58 Cabang Olahraga yang dipertandingkan pada Porprov VII Banten 2026</p>
+            </div>
+            <div id="cabor-container" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4"></div>
+        </section>
+
+        <section id="venue" class="content-section hidden">
+            <div class="mb-6">
+                <h2 class="text-2xl font-bold text-white"><i class="fa-solid fa-map-location-dot text-indigo-500 mr-2"></i>Klaster Venue Pertandingan</h2>
+                <p class="text-gray-400 text-sm">Distribusi lokasi pertandingan aset Pemkot, Swasta, dan Rencana Optimalisasi.</p>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                <div>
+                    <h3 class="text-lg font-semibold text-emerald-400 mb-3 border-b border-gray-800 pb-2"><i class="fa-solid fa-building-flag mr-2"></i>Venue Pemkot</h3>
+                    <div id="venue-pemkot" class="space-y-3"></div>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold text-sky-400 mb-3 border-b border-gray-800 pb-2"><i class="fa-solid fa-building mr-2"></i>Venue Swasta / Instansi</h3>
+                    <div id="venue-swasta" class="space-y-3"></div>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold text-amber-400 mb-3 border-b border-gray-800 pb-2"><i class="fa-solid fa-compass mr-2"></i>Rencana Venue</h3>
+                    <div id="venue-rencana" class="space-y-3"></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="hotel" class="content-section hidden">
+            <div class="mb-6">
+                <h2 class="text-2xl font-bold text-white"><i class="fa-solid fa-hotel text-indigo-500 mr-2"></i>Data Akomodasi & Penginapan</h2>
+                <p class="text-gray-400 text-sm">Ketersediaan Hotel dan Guest House pendukung kontingen atlet.</p>
+            </div>
+            <div id="hotel-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+        </section>
+
+        <section id="kesehatan" class="content-section hidden">
+            <div class="mb-6">
+                <h2 class="text-2xl font-bold text-white"><i class="fa-solid fa-hospital-user text-indigo-500 mr-2"></i>Layanan Kesehatan Rujukan</h2>
+                <p class="text-gray-400 text-sm">Daftar Rumah Sakit Kesiapsiagaan Medis di wilayah Tangerang Selatan.</p>
+            </div>
+            <div id="kesehatan-container" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+        </section>
+
+        <section id="resto" class="content-section hidden">
+            <div class="mb-6">
+                <h2 class="text-2xl font-bold text-white"><i class="fa-solid fa-utensils text-indigo-500 mr-2"></i>Kuliner & Restoran Kemitraan</h2>
+                <p class="text-gray-400 text-sm">Menampilkan data rekomendasi kuliner di Wilayah: <span id="nama-wilayah-aktif" class="text-indigo-400 font-bold uppercase"></span></p>
+            </div>
+            <div id="resto-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+        </section>
+
+    </main>
+
+    <footer class="bg-gray-950 border-t border-gray-900 py-6 px-6 text-center text-sm text-gray-500">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-4">
+            <p>&copy; 2026 Aldiyanra Saputra - Bidang Mobilisasi Sumber Daya - KONI Tangerang Selatan.</p>
+            <p class="text-xs bg-gray-900 px-3 py-1 rounded-full border border-gray-800 text-gray-400">Porprov VII Banten 2026</p>
+        </div>
+    </footer>
+
+    <script>
+        // SCRIPT TETAP SAMA SEPERTI SEBELUMNYA
+        const dataCabor = ["Cricket", "Angkat Besi", "Panahan", "Bridge", "Woodball", "Bulu Tangkis", "E-Sport", "Menembak", "Squash", "Bola Basket", "Tarung Derajat", "Taekwondo", "Dayung", "Petanque", "Gateball", "Senam", "Renang", "Atletik", "Panjat Tebing", "Catur", "Billiard", "Drumband", "Bermotor (IMI)", "Arung Jeram", "Muaythai", "Tinju", "Sepatu Roda", "Softball", "Karate", "Pencak Silat", "Bola Voli", "Tenis Meja", "Hockey", "Gulat", "Sepakbola", "Judo", "Golf", "Dance Sport", "Pickle Ball", "Modern Pentathlon", "Selancar Ombak", "Rugby", "Barongsai", "Selam", "Bowling", "Floorball", "Futsal", "Jujitsu", "Anggar", "Binaraga", "Sambo", "Sepak Takraw", "IBCA - MMA", "Kurash", "Sepeda", "Angkat Berat", "Bola Tangan", "Wushu"];
+        const venuePemkot = ["Gedung Olahraga Ciputat", "Lapangan Tenis Bintaro Jaya", "Lapangan Tenis Vila Pamulang Mas", "Lapangan Softball/Baseball Alam Sutera", "Lapangan Futsal PCC", "Wall Climbing PCC", "Lapangan Sepak Bola Pamulang Community Center", "Lap Sepakbola Stadion Mini Ciputat", "Lapangan Voli Pasir Witanaharja", "Lap Ciater Permai", "Lap Sepakbola Rempoa", "Aula Plaza Pemkot Tangerang Selatan"];
+        const venueSwasta = ["GOR Chandra Wijaya Jelupang Utara", "Bintaro Loop Pondok Aren", "JFlower ITC BSD", "Kodiklat TNI Buaran Serpong", "The Green BSD", "Sungai Cisadane Keranggan Setu", "Lanud Rumpin Ciangkal", "Mall Teras Kota BSD", "YonKav 9 Cobra Serpong", "Global Islamic School Serpong", "Universitas Terbuka Pondok Cabe", "Lap. Golf Pondok Cabe", "Skadron Pondok Cabe", "Jalur Pipa Gas Pamulang", "Stadion Kera Sakti Puspitek", "Mall WTC BSD Serpong", "MS Arena Serpong", "STAN Bintaro Pondok Aren", "ISCI Ciputat", "SMA Pembangunan Jaya Pondok Aren"];
+        const venueRencana = ["Lapangan Tennis Bintaro (Belakang KONI)", "Pamulang Community Centre", "Gelanggang Olahraga Ciputat", "Lapangan Softball/Baseball Alam Sutera", "Stadion Mini Ciputat", "Lapangan Bola Parigi, Serpong Utara", "Situ Pondok Jagung", "Bintaroo Loop", "Jalur Pinggiran Cisadane", "Pamulang Permai/Jalur Pipa Gas", "Pondok Cabe Golf"];
+        const dataRS = ["RSUD Tangerang Selatan", "RSUD Pondok Aren", "RSUD Serpong Utara", "RS Aria Sentra Medika", "RS Bhineka Bhakti Husada", "RS Buah Hati Ciputat", "RS Bunda Dalimah", "RS Eka BSD", "RS Hermina Ciputat", "RS Hermina Serpong", "RS Ichsan Medical Centre", "RS Insan Permata", "RS Islam Asshobirin", "RS Jiwa Dharma Graha", "RS Medika BSD", "RS Mitra Keluarga Bintaro", "RS Mitra Keluarga Pamulang", "RS Omni Internasional", "RS Permata Pamulang", "RS Pondok Indah Bintaro", "RS Premier Bintaro", "RS Proklamasi BSD", "RS Rumah Indonesia Sehat", "RS Sari Asih Ciputat", "RS Syarif Hidayatullah", "RSIA Buah Hati Pamulang", "RSIA Cinta Kasih", "RSIA Citra Ananda", "RSIA Dhia", "RSIA Lestari", "RSIA Permata Sarana Husada", "RSIA Prima Medika", "RSIA Putra Dalimah", "RSIA Vitalaya"];
+        
+        const dataHotel = [
+            {n:"City Smart Hotel", k:"Hotel", j:"Non Bintang", km:65}, {n:"Hotel BSD", k:"Hotel", j:"Non Bintang", km:61}, {n:"Urban Express HomTel Serpong", k:"Hotel", j:"Non Bintang", km:30}, {n:"Hotel Starlet", k:"Hotel", j:"Bintang I", km:109}, {n:"Shakti Inn", k:"Hotel", j:"Bintang I", km:59}, {n:"Kasira Residence", k:"Hotel", j:"Bintang I", km:55}, {n:"TreePark Hotel", k:"Hotel", j:"Bintang II", km:160}, {n:"Hotel Amaris", k:"Hotel", j:"Bintang II", km:102}, {n:"Nite n Day Residence", k:"Hotel", j:"Bintang II", km:102}, {n:"Citra Dream Hotel", k:"Hotel", j:"Bintang II", km:108}, {n:"Hotel Astera", k:"Hotel", j:"Bintang II", km:148}, {n:"Hotel Pranaya", k:"Hotel", j:"Bintang III", km:100}, {n:"Hotel Fiducia", k:"Hotel", j:"Non Bintang", km:99}, {n:"Hotel Melati", k:"Hotel", j:"Non Bintang", km:35}, {n:"Hotel Sion Holiday", k:"Hotel", j:"Non Bintang", km:60}, {n:"Hotel Santika BSD", k:"Hotel", j:"Bintang III", km:150}, {n:"Ramada", k:"Hotel", j:"Bintang III", km:97}, {n:"Hotel Atooi", k:"Hotel", j:"Bintang III", km:137}, {n:"Hotel Marilyn", k:"Hotel", j:"Bintang III", km:125}, {n:"Hotel Soll Marina", k:"Hotel", j:"Bintang III", km:134}, {n:"Hotel Nemuru", k:"Hotel", j:"Bintang III", km:133}, {n:"Hotel Aston Bintaro", k:"Hotel", j:"Bintang III", km:168}, {n:"Bumi Jaya Living", k:"Home Stay", j:"Non Bintang", km:30}, {n:"Bamboo Guest House", k:"Guest House", j:"Non Bintang", km:16}, {n:"Guest House 58", k:"Guest House", j:"Non Bintang", km:32}, {n:"Guest House Puri Saras", k:"Guest House", j:"Non Bintang", km:10}, {n:"Hotel Bintaro", k:"Hotel", j:"Non Bintang", km:30}, {n:"Grand Zuri Hotel", k:"Hotel", j:"Bintang IV", km:132}, {n:"Hotel Swiss Bell", k:"Hotel", j:"Bintang IV", km:107}, {n:"Swiss-Belcourt", k:"Hotel", j:"Bintang IV", km:85}, {n:"Trembesi Hotel", k:"Hotel", j:"Bintang IV", km:252}, {n:"Hotel Mercure", k:"Hotel", j:"Bintang IV", km:171}, {n:"Hotel Aviary Bintaro", k:"Hotel", j:"Bintang IV", km:125}, {n:"Hotel umbrella Mansion", k:"Hotel", j:"Non Bintang", km:30}, {n:"Hotel Santika Premiere Bintaro", k:"Hotel", j:"Bintang IV", km:167}, {n:"Tentrem Jakarta", k:"Hotel", j:"Bintang V", km:200}, {n:"Hotel Ciputat", k:"Hotel", j:"Non Bintang", km:42}, {n:"Hotel Bermartabat", k:"Hotel", j:"Non Bintang", km:9}, {n:"Radiant Center", k:"Hotel", j:"Non Bintang", km:22}, {n:"Double Tree", k:"Hotel", j:"Bintang V", km:184}
+        ];
+
+        const dataResto = {
+            "Ciputat": [
+                {nama: "Soto Betawi H. Mamat Ciputat", tipe: "Khas Betawi", rating: "4.7"},
+                {nama: "Ayam Bakar Primasa", tipe: "Indonesian Food", rating: "4.5"},
+                {nama: "Warung Spesial Sambal (SS) Ciputat", tipe: "Nusantara", rating: "4.6"}
+            ],
+            "Pamulang": [
+                {nama: "Resto Situ Gintung", tipe: "Sunda & Seafood", rating: "4.5"},
+                {nama: "Kopi Domu Pamulang", tipe: "Coffee Shop & Cafe", rating: "4.7"},
+                {nama: "Bakso Titoti Wonogiri Pamulang", tipe: "Indonesian Culinary", rating: "4.6"}
+            ],
+            "Serpong": [
+                {nama: "Gubug Makan Mang Engking BSD", tipe: "Sunda Tradisional", rating: "4.8"},
+                {nama: "The Breeze BSD Restaurants", tipe: "Modern & International", rating: "4.9"},
+                {nama: "Bandar Djakarta Gading Serpong", tipe: "Premium Seafood", rating: "4.7"}
+            ],
+            "Pondok Aren": [
+                {nama: "Talaga Sampireun Bintaro", tipe: "Sunda & Keluarga", rating: "4.8"},
+                {nama: "Pagi Sore Bintaro", tipe: "Premium Minang", rating: "4.9"},
+                {nama: "Bintaro Avenue Culinary", tipe: "Food Court & Cafe", rating: "4.6"}
+            ]
+        };
+
+        function showSection(sectionId) {
+            document.querySelectorAll('.content-section').forEach(sec => sec.classList.add('hidden'));
+            document.getElementById(sectionId).classList.remove('hidden');
+            
+            document.querySelectorAll('.nav-btn').forEach(btn => {
+                btn.classList.remove('bg-indigo-600', 'text-white', 'shadow-lg', 'shadow-indigo-600/20');
+                btn.classList.add('text-gray-400', 'hover:text-white', 'hover:bg-gray-800');
+            });
+            document.getElementById('resto-dropdown').classList.add('hidden');
+        }
+
+        function toggleRestoDropdown() {
+            document.getElementById('resto-dropdown').classList.toggle('hidden');
+        }
+
+        window.onclick = function(event) {
+            if (!event.target.matches('.nav-btn') && !event.target.closest('.nav-btn')) {
+                document.getElementById('resto-dropdown').classList.add('hidden');
+            }
+        }
+
+        function showRestoWilayah(wilayah) {
+            showSection('resto');
+            document.getElementById('nama-wilayah-aktif').innerText = wilayah;
+            const container = document.getElementById('resto-container');
+            container.innerHTML = '';
+            
+            dataResto[wilayah].forEach(resto => {
+                container.innerHTML += `
+                    <div class="custom-card p-5 rounded-2xl flex flex-col justify-between">
+                        <div>
+                            <div class="flex justify-between items-start mb-2">
+                                <span class="text-xs font-bold text-indigo-400 px-2.5 py-1 bg-indigo-500/10 rounded-full">${resto.tipe}</span>
+                                <span class="text-xs font-semibold text-amber-400"><i class="fa-solid fa-star mr-1"></i>${resto.rating}</span>
+                            </div>
+                            <h4 class="text-base font-bold text-white mb-1">${resto.nama}</h4>
+                            <p class="text-gray-500 text-xs flex items-center gap-1 mt-2">
+                                <i class="fa-solid fa-location-dot"></i> Kecamatan ${wilayah}, Kota Tangerang Selatan
+                            </p>
+                        </div>
+                    </div>
+                `;
+            });
+        }
+
+        window.onload = function() {
+            const caborContainer = document.getElementById('cabor-container');
+            dataCabor.forEach((cabor, i) => {
+                caborContainer.innerHTML += `
+                    <div class="custom-card p-4 rounded-xl flex items-center gap-3">
+                        <div class="w-8 h-8 rounded-lg bg-indigo-500/10 text-indigo-400 flex items-center justify-center font-bold text-xs">
+                            ${i+1}
+                        </div>
+                        <span class="text-sm font-semibold text-gray-300">${cabor}</span>
+                    </div>
+                `;
+            });
+
+            const pemkotContainer = document.getElementById('venue-pemkot');
+            venuePemkot.forEach(v => {
+                pemkotContainer.innerHTML += `<div class="custom-card p-3 rounded-xl text-sm font-medium border-l-4 border-l-emerald-500">${v}</div>`;
+            });
+
+            const swastaContainer = document.getElementById('venue-swasta');
+            venueSwasta.forEach(v => {
+                swastaContainer.innerHTML += `<div class="custom-card p-3 rounded-xl text-sm font-medium border-l-4 border-l-sky-500">${v}</div>`;
+            });
+
+            const rencanaContainer = document.getElementById('venue-rencana');
+            venueRencana.forEach(v => {
+                rencanaContainer.innerHTML += `<div class="custom-card p-3 rounded-xl text-sm font-medium border-l-4 border-l-amber-500">${v}</div>`;
+            });
+
+            const hotelContainer = document.getElementById('hotel-container');
+            dataHotel.forEach(h => {
+                hotelContainer.innerHTML += `
+                    <div class="custom-card p-5 rounded-2xl flex flex-col justify-between">
+                        <div>
+                            <div class="flex justify-between items-center mb-3">
+                                <span class="text-xs font-bold bg-indigo-500/10 text-indigo-400 px-2.5 py-1 rounded-full">${h.k}</span>
+                                <span class="text-xs px-2.5 py-1 rounded-full bg-gray-800 text-gray-400 font-semibold">${h.j}</span>
+                            </div>
+                            <h3 class="text-base font-bold text-white mb-2">${h.n}</h3>
+                        </div>
+                        <div class="border-t border-gray-800 pt-3 mt-4 flex justify-between items-center text-xs text-gray-400">
+                            <span>Kapasitas Kamar:</span>
+                            <span class="font-bold text-white bg-indigo-600/20 px-2 py-0.5 rounded text-indigo-300">${h.km} Room</span>
+                        </div>
+                    </div>
+                `;
+            });
+
+            const rsContainer = document.getElementById('kesehatan-container');
+            dataRS.forEach((rs, i) => {
+                rsContainer.innerHTML += `
+                    <div class="custom-card p-4 rounded-xl flex items-center gap-4">
+                        <div class="w-10 h-10 rounded-xl bg-rose-500/10 text-rose-400 flex items-center justify-center">
+                            <i class="fa-solid fa-hospital text-lg"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-sm font-bold text-white">${rs}</h4>
+                            <p class="text-xs text-gray-500 mt-0.5">Fasilitas Medis Rujukan Porprov</p>
+                        </div>
+                    </div>
+                `;
+            });
+        };
+    </script>
+</body>
+</html>
